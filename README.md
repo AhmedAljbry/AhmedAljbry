@@ -46,6 +46,11 @@ I'm a **Junior Flutter & Web Developer** focused on building reliable Flutter an
         <img src="https://github-readme-stats.vercel.app/api?username=AhmedAljbry&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1324&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="GitHub Stats" />
       </td>
     </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedAljbry&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1324&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+      </td>
+    </tr>
   </table>
 </div>
 
@@ -170,6 +175,10 @@ A pair of **100% offline-first** commercial-grade Flutter applications engineere
 **Stack:** `Flutter` · `Dart` · `Drift (SQLite Schema 5)` · `Riverpod` · `GoRouter` · `Kotlin (ZXing & Keystore)` · `AES-GCM`  
 **Links:** [Source Code](https://github.com/AhmedAljbry/Algabri-POS) · [Test Report](https://github.com/AhmedAljbry/Algabri-POS/blob/main/TEST_REPORT.md) · [Delivery Report](https://github.com/AhmedAljbry/Algabri-POS/blob/main/DELIVERY_REPORT.md) · [Release Checklist](https://github.com/AhmedAljbry/Algabri-POS/blob/main/RELEASE_CHECKLIST.md)
 
+<p align="center">
+  <a href="https://github.com/AhmedAljbry/Algabri-POS"><img src="assets/screenshots/algabri_pos/feature.png" width="520" alt="Algabri POS Feature Graphic" /></a>
+</p>
+
 ---
 
 ### ⚖️ [Mahokame App (`mahokame_app`)](https://github.com/AhmedAljbry/mahokame_app) — Citizen & Lawyer Judicial Platform
@@ -179,6 +188,12 @@ A pair of **100% offline-first** commercial-grade Flutter applications engineere
 **Stack:** `Flutter` · `Dart` · `Firebase (Auth / Firestore / Storage)` · `BLoC / Cubit` · `GetX`  
 **Links:** [Repository](https://github.com/AhmedAljbry/mahokame_app) · [Project Case Study](https://www.ahmedalgabri.com/#/projects/mahokame-app)
 
+<p align="center">
+  <img src="assets/screenshots/mahokame/screen-23.png" width="185" alt="Mahokame Dashboard" />
+  <img src="assets/screenshots/mahokame/screen-39.png" width="185" alt="Mahokame Electronic Services" />
+  <img src="assets/screenshots/mahokame/screen-61.png" width="185" alt="Mahokame Lawyer Directory" />
+</p>
+
 ---
 
 ### 🏛️ [System Mohkema (`system_mohkema`)](https://github.com/AhmedAljbry/system_mohkema) — Court Administration & Video Hearings
@@ -187,6 +202,12 @@ A pair of **100% offline-first** commercial-grade Flutter applications engineere
 **Solution:** Built the administrative companion sharing the same Cloud Firestore & Storage backend — enabling incoming complaint triage, Criminal/Civil/Personal case & session management, **1-on-1 and group remote video court hearings via ZEGOCLOUD**, and automated multi-channel notifications via **FCM, SMS, and WhatsApp**.  
 **Stack:** `Flutter` · `Dart` · `Firebase (Firestore / Storage / FCM)` · `BLoC / Cubit` · `ZEGOCLOUD`  
 **Links:** [Repository](https://github.com/AhmedAljbry/system_mohkema) · [Mahokame Client App](https://github.com/AhmedAljbry/mahokame_app)
+
+<p align="center">
+  <img src="assets/screenshots/system_mohkema/screen-07.jpg" width="185" alt="System Mohkema Dashboard" />
+  <img src="assets/screenshots/system_mohkema/screen-09.jpg" width="185" alt="System Mohkema Case Review" />
+  <img src="assets/screenshots/system_mohkema/screen-19.jpg" width="185" alt="System Mohkema Court Sessions" />
+</p>
 
 ---
 
