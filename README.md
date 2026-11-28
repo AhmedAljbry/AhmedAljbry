@@ -1,84 +1,94 @@
-# Ahmed Algabri
+<div align="center">
+  <img src="https://github.com/AhmedAljbry.png" width="112" alt="Ahmed Algabri" />
+  <h1>Ahmed Algabri</h1>
+  <p><strong>Junior Flutter &amp; Web Developer</strong></p>
+  <p>Flutter apps · Business systems · Responsive web products</p>
+  <p>
+    <a href="https://www.ahmedalgabri.com/">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/ahmed-al-gabri-4b9181276/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://github.com/AhmedAljbry">GitHub</a>
+  </p>
+</div>
 
-### Junior Flutter & Web Developer
+---
 
-I build Flutter applications and responsive web interfaces. I am seeking junior roles in Flutter development and web/application development, with a focus on useful product flows and clear user interfaces.
+## About
+
+I build Flutter applications and web products, from Arabic-first mobile flows to business systems and responsive websites. I’m seeking **Junior Flutter Developer** and **Junior Web/Application Developer** roles.
 
 ## Skills
 
-- **Flutter:** Dart, Flutter, Flutter Web
-- **Web:** React, TypeScript, Vite, Tailwind CSS
-- **State and data:** BLoC/Cubit, Riverpod, Provider, Drift/SQLite, Firebase Auth/Firestore
-- **Integration and UI:** Dio, responsive layouts, Arabic/English localization
+| Area | Project-backed skills |
+|---|---|
+| **Flutter & mobile** | Flutter, Dart, Android, Flutter Web, Arabic/English localization and RTL |
+| **State & data** | BLoC/Cubit, GetX, Riverpod, Provider, Drift/SQLite, sqflite |
+| **Web** | React, TypeScript, Vite, Tailwind CSS |
+| **Integration & UI** | Firebase Auth/Firestore/Storage, REST APIs with Dio, Material 3, Kotlin for Android |
 
-## Selected projects
+## Featured projects
 
-### Algabri POS — Android point of sale and inventory
+### [Mahokame](https://www.ahmedalgabri.com/#/projects/mahokame-app) · Flutter team project
 
-An offline-first sales and inventory app for small retailers.
+An Arabic-first citizen and lawyer app for digital legal services, including case requests, lawyer discovery and communication, and document workflows.
 
-**My work:** Adapted the MIT-licensed [Nexus-POS source](https://github.com/ba3b/Nexus-POS) into Algabri POS. My commits rework local account and data flows, Android branding and integration, Arabic UI, and add a pharmacy demo catalog with sample operations.
+- **My role:** Team lead and lead Flutter engineer. I handled requirements analysis, architecture planning, team coordination and code review, Firebase integration oversight, and core screen development.
+- **Tech:** Flutter, Dart, Firebase Auth/Firestore/Storage, BLoC/Cubit, GetX.
+- **Status:** The source repository is private and no public app build is linked. The project overview above is public.
 
-**Tech:** Flutter, Dart, Drift/SQLite, Riverpod, Kotlin for Android integration.  
-**Status:** In development; no public store release or GitHub release is listed.
+### [Sirate Mustaqeem](https://github.com/AhmedAljbry/islamic) · Flutter
 
-[Code](https://github.com/AhmedAljbry/Algabri-POS) · [MIT-licensed source project](https://github.com/ba3b/Nexus-POS)
+An Arabic/English companion for Quran reading and daily worship tracking.
 
-### Sirate Mustaqeem — worship companion app
+- **My contribution:** Extended the MIT-licensed [Sirat-E-Mustaqeem project](https://github.com/muhammadtalhasultan/Sirat-E-Mustaqeem) with the app rebrand, recitation progress and reciter selection, prayer tracking, Khatmah planning, and a Waqf dedication flow.
+- **Tech:** Flutter, Dart, BLoC/HydratedBloc, SQLite, audio, localization.
+- **Status:** In development; no signed public release is listed.
+- **Links:** [Source](https://github.com/AhmedAljbry/islamic) · [Upstream project](https://github.com/muhammadtalhasultan/Sirat-E-Mustaqeem)
 
-An Arabic and English app for Quran, prayer, and daily worship tracking.
-
-**My work:** This repository extends the MIT-licensed [Sirat-E-Mustaqeem project](https://github.com/muhammadtalhasultan/Sirat-E-Mustaqeem). My changes include the app rebrand and new recitation progress, reciter selection, prayer-time tracking, Khatmah planning, and a first-run Waqf dedication flow.
-
-**Tech:** Flutter, Dart, BLoC/HydratedBloc, SQLite, audio playback, localization.  
-**Status:** In development; no signed public release is listed.
-
-[Code](https://github.com/AhmedAljbry/islamic) · [Upstream project](https://github.com/muhammadtalhasultan/Sirat-E-Mustaqeem)
-
-<p>
-  <a href="https://github.com/AhmedAljbry/islamic/blob/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153005.jpg">
-    <img src="https://raw.githubusercontent.com/AhmedAljbry/islamic/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153005.jpg" alt="Sirate Mustaqeem home screen" width="220" />
-  </a>
+<p align="center">
+  <a href="https://github.com/AhmedAljbry/islamic/blob/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153005.jpg"><img src="https://raw.githubusercontent.com/AhmedAljbry/islamic/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153005.jpg" width="170" alt="Sirate Mustaqeem home screen" /></a>
+  <a href="https://github.com/AhmedAljbry/islamic/blob/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153020.jpg"><img src="https://raw.githubusercontent.com/AhmedAljbry/islamic/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153020.jpg" width="170" alt="Khatmah progress screen" /></a>
+  <a href="https://github.com/AhmedAljbry/islamic/blob/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153044.jpg"><img src="https://raw.githubusercontent.com/AhmedAljbry/islamic/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153044.jpg" width="170" alt="Quran recitation controls" /></a>
 </p>
 
-### Kromiqa — Flutter photo editor
+### [Algabri POS](https://github.com/AhmedAljbry/Algabri-POS) · Flutter / Android
 
-An individual project for photo editing, with image masking/inpainting and adjustment tools.
+An offline-first point-of-sale and inventory app for small retail workflows.
 
-**My work:** Built the Flutter editor screens and feature flows for image selection, masks, filters, and effects. The public source repository is currently named lama-master.
+- **My contribution:** Adapted the MIT-licensed [Nexus-POS](https://github.com/ba3b/Nexus-POS) codebase. My changes include local account and data flows, Arabic branding and UI, Android integration, and a pharmacy demo catalog.
+- **Tech:** Flutter, Dart, Drift/SQLite, Riverpod, Kotlin.
+- **Status:** In development; no public store release is listed.
+- **Links:** [Source](https://github.com/AhmedAljbry/Algabri-POS) · [Test report](https://github.com/AhmedAljbry/Algabri-POS/blob/main/TEST_REPORT.md) · [Upstream project](https://github.com/ba3b/Nexus-POS)
 
-**Tech:** Flutter, Dart, BLoC, Dio, ML Kit, image processing.  
-**Status:** In progress; no public release is listed.
+### [Algabri ERP](https://github.com/AhmedAljbry/Algabri-ERP) · Flutter / Android
 
-[Code](https://github.com/AhmedAljbry/lama-master)
+An accounting, finance, and inventory app for business workflows.
 
-### Sumifun — Flutter Web product site
+- **My contribution:** Rebranded an existing Abu-Ali ERP codebase (whose initial commit is by ENG-Ebraheem), built the Algabri Material 3 light/dark design system, refreshed app-wide UI and branding, and prepared the Android beta release.
+- **Tech:** Flutter, Dart, SQLite, Material 3.
+- **Status:** Android beta v1.0.0-beta.1 is available; no stable store listing is linked.
+- **Links:** [Source](https://github.com/AhmedAljbry/Algabri-ERP) · [Beta APK](https://github.com/AhmedAljbry/Algabri-ERP/releases/tag/v1.0.0-beta.1) · [Android screenshots](https://github.com/AhmedAljbry/Algabri-ERP/tree/main/screenshots/android)
 
-A personal product catalog and information experience with a product-verification interface.
+<p align="center">
+  <a href="https://github.com/AhmedAljbry/Algabri-ERP/blob/main/screenshots/android/dashboard.jpg"><img src="https://raw.githubusercontent.com/AhmedAljbry/Algabri-ERP/main/screenshots/android/dashboard.jpg" width="300" alt="Algabri ERP Android dashboard" /></a>
+  <a href="https://github.com/AhmedAljbry/Algabri-ERP/blob/main/screenshots/android/reports-overview.jpg"><img src="https://raw.githubusercontent.com/AhmedAljbry/Algabri-ERP/main/screenshots/android/reports-overview.jpg" width="300" alt="Algabri ERP Android reports overview" /></a>
+</p>
 
-**My work:** Built the Flutter Web client, including adaptive layouts, product and detail pages, localized content, and help and policy screens. I built the product-verification UI; the repository does not document a live verification service.
+### [Personal portfolio website](https://www.ahmedalgabri.com/) · React / TypeScript
 
-**Tech:** Flutter Web, Dart, Provider, localization.  
-**Status:** Public source is available; no current hosted demo is linked.
+A live bilingual website presenting my projects and professional work.
 
-[Code](https://github.com/AhmedAljbry/sumifun)
+- **My contribution:** Built the responsive portfolio and project pages.
+- **Tech:** React, TypeScript, Vite, Tailwind CSS.
+- **Status:** Live; the source code is not in a public repository.
 
-### Personal portfolio website
+## Experience
 
-A bilingual site for presenting projects and professional experience.
+- **Contract work — Manazel Al-Musk** · Dec 2024–Nov 2025  
+  Worked on four commercial websites and an admin panel for order and product-quality workflows. Client implementation is not linked here.
 
-**My work:** Built the responsive site and project pages with React and TypeScript.
-
-**Tech:** React, TypeScript, Vite, Tailwind CSS.  
-**Status:** Live site; source code is not in a public GitHub repository.
-
-[View portfolio](https://ahmedalgabri.com/)
-
-## Contract and team experience
-
-- **Contract — Manazel Al-Musk** · Dec 2024–Nov 2025. Worked on four commercial websites and a shared admin panel, including order and product-quality workflows. Client implementation is not linked here.
-- **Volunteer team contribution — RichMaal** · Feb–Jul 2026. Contributed to marketing pages, the company website, and internal management modules; gained introductory experience with Odoo Sales. [Company website](https://richmaal.com/).
+- **Volunteer team contribution — RichMaal** · Feb–Jul 2026  
+  Contributed to marketing pages, the company website, and management modules; gained introductory experience with Odoo Sales. [Company website](https://richmaal.com/)
 
 ## Contact
 
-[GitHub](https://github.com/AhmedAljbry) · [Portfolio](https://ahmedalgabri.com/) · [LinkedIn](https://www.linkedin.com/in/ahmed-al-gabri-4b9181276/)
+[GitHub](https://github.com/AhmedAljbry) · [Portfolio](https://www.ahmedalgabri.com/) · [LinkedIn](https://www.linkedin.com/in/ahmed-al-gabri-4b9181276/)
