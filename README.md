@@ -4,7 +4,15 @@
   <p>
     <a href="https://www.ahmedalgabri.com/"><img src="https://img.shields.io/badge/Portfolio-ahmedalgabri.com-0F172A?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
     <a href="https://www.linkedin.com/in/ahmed-al-gabri-4b9181276/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="mailto:eng.ahmed.algabri@gmail.com"><img src="https://img.shields.io/badge/Email-eng.ahmed.algabri%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://wa.me/966545846319"><img src="https://img.shields.io/badge/WhatsApp-%2B966_545_846_319-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
     <a href="https://github.com/AhmedAljbry"><img src="https://img.shields.io/badge/GitHub-AhmedAljbry-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+    <!-- Ready-to-enable social & CV badges (uncomment and replace URL when ready):
+    <a href="YOUR_RESUME_URL"><img src="https://img.shields.io/badge/Resume-CV-6366F1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
+    <a href="YOUR_MEDIUM_URL"><img src="https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+    <a href="YOUR_YOUTUBE_URL"><img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+    <a href="YOUR_STACKOVERFLOW_URL"><img src="https://img.shields.io/badge/Stack_Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+    -->
   </p></div>
 
 ---
@@ -228,6 +236,8 @@ A pair of **100% offline-first** commercial-grade Flutter applications engineere
   <p>
     <a href="https://www.ahmedalgabri.com/">Portfolio</a> &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/ahmed-al-gabri-4b9181276/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="mailto:eng.ahmed.algabri@gmail.com">Email</a> &nbsp;·&nbsp;
+    <a href="https://wa.me/966545846319">WhatsApp</a> &nbsp;·&nbsp;
     <a href="https://github.com/AhmedAljbry">GitHub</a>
   </p>
 </div>
