@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://github.com/AhmedAljbry.png" width="120" alt="Ahmed Algabri" style="border-radius: 50%;" />
   <h1>Ahmed Algabri · أحمد الجبري</h1>
-  <p><strong>Flutter &amp; Web Developer — Android · Web · Desktop</strong></p>
+  <p><strong>Junior Flutter &amp; Web Developer — Android · Web</strong></p>
   <p>
     <em>Building offline-first business systems, Arabic-first (RTL) mobile apps, and modern responsive web products.</em>
   </p>
@@ -9,14 +9,13 @@
     <a href="https://www.ahmedalgabri.com/"><img src="https://img.shields.io/badge/Portfolio-ahmedalgabri.com-0F172A?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
     <a href="https://www.linkedin.com/in/ahmed-al-gabri-4b9181276/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
     <a href="https://github.com/AhmedAljbry"><img src="https://img.shields.io/badge/GitHub-AhmedAljbry-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  </p>
-</div>
+  </p></div>
 
 ---
 
 ## About Me
 
-I'm a **Flutter & Web Developer** focused on shipping reliable, production-ready applications — not just prototypes. My specialty is **Arabic-first (RTL) mobile engineering**, **offline-first local-data architectures (SQLite / Drift)**, and **end-to-end business & judicial systems**.
+I'm a **Junior Flutter & Web Developer** focused on building reliable Flutter and web applications. My work centers on Arabic-first (RTL) mobile experiences, offline-first local data with SQLite/Drift, and business and judicial systems. I'm seeking **Junior Flutter Developer** and **Junior Web/Application Developer** roles.
 
 - Engineered **Algabri ERP**, a 30-table offline-first accounting, finance, and multi-warehouse inventory platform backed by strict double-entry bookkeeping and **142 passing tests**.
 - Built **Algabri POS**, an offline-first multi-sector Point of Sale supporting **Retail, Pharmacy, Medical Laboratory (with PDF lab reports), Restaurant, and Grocery** workflows — complete with ZATCA Phase 1 TLV QR, native Kotlin ZXing barcode scanning, and AES-GCM encrypted backups.
@@ -126,10 +125,21 @@ A pair of **100% offline-first** commercial-grade Flutter applications engineere
 <p align="center">
   <a href="https://github.com/AhmedAljbry/islamic/blob/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153005.jpg"><img src="https://raw.githubusercontent.com/AhmedAljbry/islamic/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153005.jpg" width="165" alt="Sirate Mustaqeem Home" /></a>
   <a href="https://github.com/AhmedAljbry/islamic/blob/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153020.jpg"><img src="https://raw.githubusercontent.com/AhmedAljbry/islamic/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153020.jpg" width="165" alt="Khatmah Progress" /></a>
-  <a href="https://github.com/AhmedAljbry/islamic/blob/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153044.jpg"><img src="https://raw.githubusercontent.com/AhmedAljbry/islamic/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153044.jpg" width="165" alt="Quran Recitation Controls" /></a>
-</p>
+  <a href="https://github.com/AhmedAljbry/islamic/blob/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153044.jpg"><img src="https://raw.githubusercontent.com/AhmedAljbry/islamic/main/docs/reference-screenshots/2026-11-27/Screenshot_20261127_153044.jpg" width="165" alt="Quran Recitation Controls" /></a></p>
 
 ---
+
+### 📸 Kromiqa — Photo Editing App · Independent Project
+
+**Purpose:** A photo editor for image restoration and retouching, with object removal, old-photo restoration, filter transfer, and skin-retouching features.
+
+**My role:** Built the app independently and implemented these editing features.
+
+**Status:** Completed. The source repository is no longer public, so a public code or release link is unavailable.
+
+---
+
+
 
 ## 🌐 Web & Dashboard Projects
 
