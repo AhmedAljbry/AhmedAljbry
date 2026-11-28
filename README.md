@@ -102,6 +102,7 @@ A pair of **100% offline-first** commercial-grade Flutter applications engineere
         <img src="https://img.shields.io/badge/Material_3-10B981?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Material 3" />
       </td>
       <td align="center" valign="top">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /><br/>
         <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /><br/>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /><br/>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /><br/>
@@ -111,22 +112,24 @@ A pair of **100% offline-first** commercial-grade Flutter applications engineere
         <img src="https://img.shields.io/badge/Tailwind_&_Vite-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind & Vite" />
       </td>
       <td align="center" valign="top">
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" /><br/>
-        <img src="https://img.shields.io/badge/Drift_ORM-0284C7?style=for-the-badge" alt="Drift" /><br/>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /><br/>
+        <img src="https://img.shields.io/badge/SQL-0284C7?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" /><br/>
+        <img src="https://img.shields.io/badge/NoSQL-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="NoSQL" /><br/>
+        <img src="https://img.shields.io/badge/SQLite_&_Drift-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite & Drift" /><br/>
         <img src="https://img.shields.io/badge/Firebase_Auth-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase Auth" /><br/>
         <img src="https://img.shields.io/badge/Cloud_Firestore-FFA000?style=for-the-badge&logo=firebase&logoColor=white" alt="Firestore" /><br/>
-        <img src="https://img.shields.io/badge/Firebase_Storage-F57C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Storage" /><br/>
-        <img src="https://img.shields.io/badge/FCM_Push-E65100?style=for-the-badge&logo=firebase&logoColor=white" alt="FCM" /><br/>
+        <img src="https://img.shields.io/badge/Storage_&_FCM-E65100?style=for-the-badge&logo=firebase&logoColor=white" alt="Storage & FCM" /><br/>
         <img src="https://img.shields.io/badge/AES--GCM_&_PBKDF2-0F766E?style=for-the-badge" alt="Security" />
       </td>
       <td align="center" valign="top">
+        <img src="https://img.shields.io/badge/AI_Agents-6366F1?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agents" /><br/>
+        <img src="https://img.shields.io/badge/AI_Tools-0EA5E9?style=for-the-badge&logo=googlegemini&logoColor=white" alt="AI Tools" /><br/>
         <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /><br/>
         <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /><br/>
         <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" /><br/>
         <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" /><br/>
         <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /><br/>
-        <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" /><br/>
-        <img src="https://img.shields.io/badge/ZATCA_&_Arabic_PDF-1E293B?style=for-the-badge" alt="ZATCA & PDF" />
+        <img src="https://img.shields.io/badge/Postman_&_ZATCA-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman & ZATCA" />
       </td>
     </tr>
   </table>
