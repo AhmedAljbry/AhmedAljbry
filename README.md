@@ -57,8 +57,9 @@ I'm a **Junior Flutter & Web Developer** focused on building reliable Flutter an
 | :--- | :--- | :--- |
 | [**Algabri-ERP**](https://github.com/AhmedAljbry/Algabri-ERP) | Offline-first Accounting, Finance & Warehouse Management System — 4-level Chart of Accounts, double-entry journals, multi-organization isolation, weighted average costing, 12 stock reports & Arabic PDF engine | `Flutter · SQLite (30 Tables) · Material 3` · [Beta v1.0.0-beta.1](https://github.com/AhmedAljbry/Algabri-ERP/releases/tag/v1.0.0-beta.1) |
 | [**Algabri-POS**](https://github.com/AhmedAljbry/Algabri-POS) | Offline-first multi-sector POS & Inventory (Retail, Pharmacy, Medical Lab, Restaurant, Grocery) — customer ledger, ZATCA Phase 1 TLV QR, native ZXing scanner & AES-GCM encrypted backups | `Flutter · Drift · Riverpod · Kotlin` · Active |
-| [**Sirate Mustaqeem**](https://github.com/AhmedAljbry/islamic) | Bilingual (AR/EN) Quran & daily worship companion — recitation & reciter selection, prayer tracking, Khatmah planner & Waqf dedication flow | `Flutter · BLoC/HydratedBloc · SQLite` · Active |
-| [**Mahokame Ecosystem**](https://www.ahmedalgabri.com/#/projects/mahokame-app) | Two-app Arabic-first judicial platform: Citizen & Lawyer App (`mahokame_app`) + Court Admin & ZEGOCLOUD Video Hearings (`system_mohkema`) | `Flutter · Firebase · BLoC · ZEGOCLOUD` · Private Repo |
+| [**Sirate Mustaqeem (`islamic`)**](https://github.com/AhmedAljbry/islamic) | Bilingual (AR/EN) Quran & daily worship companion — recitation & reciter selection, prayer tracking, Khatmah planner & Waqf dedication flow | `Flutter · BLoC/HydratedBloc · SQLite` · Active |
+| [**Mahokame App (`mahokame_app`)**](https://github.com/AhmedAljbry/mahokame_app) | Arabic-first Citizen & Lawyer Judicial App — 9 legal documentation workflows, lawsuit/complaint filing, rated lawyer directory & real-time chat | `Flutter · Firebase · BLoC · GetX` · Team Lead |
+| [**System Mohkema (`system_mohkema`)**](https://github.com/AhmedAljbry/system_mohkema) | Court Administration & Case Management System — lawsuit review, Criminal/Civil/Personal hearing scheduling, ZEGOCLOUD video hearings & FCM/SMS/WhatsApp alerts | `Flutter · Firebase · BLoC · ZEGOCLOUD` · Team Lead |
 | [**Sumifun Web**](https://github.com/AhmedAljbry/sumifun) | Multilingual Flutter Web product-verification and interactive catalog interface | `Flutter Web · Dart` · Public |
 | [**Personal Portfolio**](https://www.ahmedalgabri.com/) | Bilingual responsive portfolio and interactive project showcase | `React · TypeScript · Vite · Tailwind` · Live |
 
@@ -171,16 +172,21 @@ A pair of **100% offline-first** commercial-grade Flutter applications engineere
 
 ---
 
-### ⚖️ [Mahokame Ecosystem](https://www.ahmedalgabri.com/#/projects/mahokame-app) — Judicial Services & Court Management
+### ⚖️ [Mahokame App (`mahokame_app`)](https://github.com/AhmedAljbry/mahokame_app) — Citizen & Lawyer Judicial Platform
 
-**Problem:** Digitize end-to-end judicial workflows in Arabic — from citizen complaints, legal documentation, and verified lawyer consultations to court session scheduling and remote video hearings.  
-**Solution:** Led the team as **Team Lead & Lead Flutter Engineer** across two synchronized apps sharing a real-time Firebase backend:
-1. **Mahokame (`mahokame_app`):** Citizen & lawyer client app with 9 specialized legal documentation workflows, lawsuit/complaint filing with evidence uploads, rated lawyer directory, real-time chat, Hijri date support (`jhijri`), and biometric lock (`local_auth`).
-2. **System Mohkema (`system_mohkema`):** Court administration control center for reviewing incoming cases, scheduling Criminal/Civil/Personal hearings, conducting **1-on-1 & group remote video court sessions via ZEGOCLOUD**, and dispatching **FCM, SMS & WhatsApp** litigant notifications.
+**Problem:** Provide Arabic-speaking citizens and legal practitioners with one digital gateway to file lawsuits and complaints, access electronic legal documentation, and connect with verified lawyers.  
+**Solution:** Led the team as **Team Lead & Lead Flutter Engineer** to build an Arabic-first (`RTL`) Flutter app powered by Firebase (`Auth`, `Cloud Firestore`, `Firebase Storage`) with 9 specialized legal documentation workflows, evidence uploads, a rated lawyer directory, real-time lawyer-client chat, Hijri date support (`jhijri`), and biometric authentication (`local_auth`).  
+**Stack:** `Flutter` · `Dart` · `Firebase (Auth / Firestore / Storage)` · `BLoC / Cubit` · `GetX`  
+**Links:** [Repository](https://github.com/AhmedAljbry/mahokame_app) · [Project Case Study](https://www.ahmedalgabri.com/#/projects/mahokame-app)
 
-**Stack:** `Flutter` · `Dart` · `Firebase (Auth / Firestore / Storage / FCM)` · `BLoC/Cubit` · `GetX` · `ZEGOCLOUD`  
-**Delivery:** Implementation complete *(repositories are private; full case study available on portfolio)*.  
-**Links:** [Project Case Study](https://www.ahmedalgabri.com/#/projects/mahokame-app)
+---
+
+### 🏛️ [System Mohkema (`system_mohkema`)](https://github.com/AhmedAljbry/system_mohkema) — Court Administration & Video Hearings
+
+**Problem:** Give court administrators and judges a real-time operational control center synchronized with the citizen app to review cases, schedule hearings, and conduct remote court sessions.  
+**Solution:** Built the administrative companion sharing the same Cloud Firestore & Storage backend — enabling incoming complaint triage, Criminal/Civil/Personal case & session management, **1-on-1 and group remote video court hearings via ZEGOCLOUD**, and automated multi-channel notifications via **FCM, SMS, and WhatsApp**.  
+**Stack:** `Flutter` · `Dart` · `Firebase (Firestore / Storage / FCM)` · `BLoC / Cubit` · `ZEGOCLOUD`  
+**Links:** [Repository](https://github.com/AhmedAljbry/system_mohkema) · [Mahokame Client App](https://github.com/AhmedAljbry/mahokame_app)
 
 ---
 
