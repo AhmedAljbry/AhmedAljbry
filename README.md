@@ -1,10 +1,6 @@
 <div align="center">
-  <img src="https://github.com/AhmedAljbry.png" width="120" alt="Ahmed Algabri" style="border-radius: 50%;" />
-  <h1>Ahmed Algabri · أحمد الجبري</h1>
-  <p><strong>Junior Flutter &amp; Web Developer — Android · Web</strong></p>
-  <p>
-    <em>Building offline-first business systems, Arabic-first (RTL) mobile apps, and modern responsive web products.</em>
-  </p>
+  <img src="assets/banner.png" alt="Ahmed Algabri — Flutter & Web Developer" width="100%" />
+  <br /><br />
   <p>
     <a href="https://www.ahmedalgabri.com/"><img src="https://img.shields.io/badge/Portfolio-ahmedalgabri.com-0F172A?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
     <a href="https://www.linkedin.com/in/ahmed-al-gabri-4b9181276/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -64,15 +60,22 @@ A pair of **100% offline-first** commercial-grade Flutter applications engineere
 
 ---
 
-## 🔧 Core Stack
+## 🛠️ Tech Stack
 
-- **Languages:** `Dart` · `TypeScript` · `JavaScript` · `Kotlin` · `SQL` · `HTML/CSS`
-- **Frameworks:** `Flutter (Android · Web · Desktop)` · `React` · `Vite` · `Tailwind CSS`
-- **State Management:** `BLoC / Cubit / HydratedBloc` · `Riverpod` · `GetX` · `Provider`
-- **Local & Cloud Data:** `SQLite` · `Drift` · `sqflite` · `Firebase (Auth · Firestore · Storage · FCM)`
-- **Security & Compliance:** `PBKDF2` · `AES-GCM` · `SHA-256` · `Android Keystore` · `local_auth` · `ZATCA Phase 1 TLV QR`
-- **APIs, Media & Hardware:** `REST (Dio / HTTP)` · `ZEGOCLOUD Video` · `ZXing Barcode (Kotlin)` · `Arabic PDF Engine` · `Odoo Sales`
-- **Tools:** `Git` · `GitHub` · `Android Studio` · `VS Code` · `Figma` · `Postman`
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white) |
+| **Frameworks & UI** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Material 3](https://img.shields.io/badge/Material_3-10B981?style=flat-square&logo=materialdesign&logoColor=white) |
+| **AI-Assisted Dev** | `Antigravity` · `MCP (Model Context Protocol)` · `AI Pair-Programming` · `Prompt Engineering` |
+| **Architecture** | `Clean Architecture` · `Repository Pattern` · `Modular Design` · `Double-Entry Accounting` · `SOLID` |
+| **State Management** | `BLoC` · `Cubit` · `HydratedBloc` · `Riverpod` · `GetX` · `Provider` |
+| **Backend & APIs** | `REST APIs` · `Dio` · `HTTP` · `Firestore Streams` · `ZEGOCLOUD Video` · `Odoo Sales` |
+| **Firebase** | `Firebase Auth` · `Cloud Firestore` · `Firebase Storage` · `FCM (Push Notifications)` |
+| **Database & Storage** | `SQLite` · `Drift` · `sqflite` · `SharedPreferences` · `Local File Sandbox` |
+| **Security & Compliance** | `PBKDF2` · `AES-GCM` · `SHA-256` · `Android Keystore` · `Biometric Auth (local_auth)` · `ZATCA Phase 1 TLV QR` |
+| **Media, PDF & Hardware** | `Native Arabic RTL PDF Engine` · `Thermal Printing (58mm/80mm)` · `ZXing Barcode (Kotlin)` · `HID Scanners` |
+| **Testing & Quality** | `Unit Tests (142+)` · `Widget Tests` · `Integration Tests` · `Flutter Lints` |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
 
 ---
 
