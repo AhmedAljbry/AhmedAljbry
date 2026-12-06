@@ -268,3 +268,14 @@ A pair of **100% offline-first** commercial-grade Flutter applications engineere
     <a href="https://github.com/AhmedAljbry">GitHub</a>
   </p>
 </div>
+
+
+### 🚀 Featured Project
+
+#### 🦙 [Kromiqa LaMa Server & RunPod Worker](https://github.com/jxunknown/kromiqa-runpod-server)
+> **Production-Ready GPU Image Inpainting & Restoration Engine**
+
+A scalable AI image restoration backend powered by **Big-LaMa**, **FastAPI**, **RunPod Serverless GPU** (with NVML telemetry & pixel-budget admission), and a **Cloudflare Workers + D1/R2** edge gateway.
+
+- 🎨 **Capabilities:** Object removal, region healing, edge cleaning, background cleanup, and one-tap smart auto-restore (up to 60 MP).
+- 🛠️ **Stack:** `Python` • `PyTorch (CUDA 12.1)` • `FastAPI` • `RunPod Serverless` • `Cloudflare Workers / D1 / R2` • `Docker`
