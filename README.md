@@ -19,12 +19,13 @@
 
 ## About Me
 
-I'm a **Junior Flutter & Web Developer** focused on building reliable Flutter and web applications. My work centers on Arabic-first (RTL) mobile experiences, offline-first local data with SQLite/Drift, and business and judicial systems. I'm seeking **Junior Flutter Developer** and **Junior Web/Application Developer** roles.
+I'm a **Junior Application Developer (B.Sc. in Information Technology)** specializing in cross-platform **Flutter** applications, centralized **web and admin systems**, and practical **AI integrations** (Python FastAPI + LaMa AI). I'm seeking **Junior Application / Software / Flutter Developer** opportunities in Saudi Arabia and remotely.
 
 - Engineered **Algabri ERP**, a 30-table offline-first accounting, finance, and multi-warehouse inventory platform backed by strict double-entry bookkeeping and **142 passing tests**.
 - Built **Algabri POS**, an offline-first multi-sector Point of Sale supporting **Retail, Pharmacy, Medical Laboratory (with PDF lab reports), Restaurant, and Grocery** workflows — complete with ZATCA Phase 1 TLV QR, native Kotlin ZXing barcode scanning, and AES-GCM encrypted backups.
 - Led architecture and engineering as **Team Lead** for the **Mahokame** two-app judicial ecosystem (Citizen/Lawyer app + Court Administration & ZEGOCLOUD video-hearing system).
-- Delivered **4 commercial websites and an internal admin panel** under contract for **Manazel Al-Musk**, and contributed to web & Odoo Sales modules at **RichMaal**.
+- Delivered **4 live commercial websites and a centralized admin panel** (with 12-digit product authenticity verification) under contract for **Manazel Al-Musk** in Saudi Arabia, and contributed to React/Node.js & Odoo Sales modules at **RichMaal**.
+- Developed **Sirate Mustaqeem** (bilingual AR/EN daily worship companion with BLoC/HydratedBloc & SQLite) and **Kromiqa** (Flutter + Python FastAPI + LaMa AI photo retouching app, in development).
 
 📌 **Full portfolio & case studies:** [ahmedalgabri.com](https://www.ahmedalgabri.com/)
 
