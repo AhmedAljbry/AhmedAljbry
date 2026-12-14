@@ -70,7 +70,7 @@ Started from the open-source Nexus-POS and rebuilt it as an offline-first suite 
   <img src="assets/screenshots/algabri_pos/day1_offline.png" width="200" alt="Algabri POS keeps selling offline" />
   <img src="assets/screenshots/algabri_pos/day4_each_business.png" width="200" alt="Each business type sees its own catalog" />
   <img src="assets/screenshots/algabri_pos/day5_performance.png" width="200" alt="Tested with 10,000 products and 3,000 invoices" />
-  <img src="assets/screenshots/algabri_pos/w2_14_full_map.png" width="200" alt="Algabri POS feature map" />
+  <img src="assets/screenshots/algabri_pos/day2_one_tap.png" width="200" alt="One tap to record an exact cash sale" />
 </p>
 
 ---
