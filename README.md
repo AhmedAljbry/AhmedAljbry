@@ -33,13 +33,15 @@ Native Arabic speaker, so Arabic-first and RTL apps are home ground. **Open to F
 
 ## 📱 Featured Projects
 
-### 🤖 Kromiqa — AI Photo Editor *(release in preparation · private repo, demo on request)*
+### 🤖 [Kromiqa](https://github.com/AhmedAljbry/Kromiqa) — AI Photo Editor *(QA build · Google Play release in preparation)*
 
 A bilingual Flutter photo editor: object removal, background blur, subject cut-out, filters, and perspective tools.
 
 - **App:** Flutter, BLoC, go_router, on-device ML Kit segmentation, Google Play Billing, AdMob, Firebase (Auth, Firestore, Remote Config, Crashlytics, FCM).
 - **Backend:** FastAPI running the LaMa model on RunPod serverless GPUs, behind a Cloudflare Workers gateway (HMAC auth, rate limiting, R2). Handles 60-megapixel images without downscaling.
 - **Admin:** a separate Flutter operations console with MFA for GPU queues, users, subscriptions, and revenue.
+
+[Repository](https://github.com/AhmedAljbry/Kromiqa) · [⬇ Download Android APK](https://github.com/AhmedAljbry/Kromiqa/releases/latest) · App source is private, demo on request
 
 ---
 
