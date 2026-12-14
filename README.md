@@ -47,7 +47,7 @@ A bilingual Flutter photo editor: object removal, background blur, subject cut-o
 
 Double-entry accounting for several companies in one app, fully offline: 19 modules, a 30-table SQLite schema, and 12+ financial reports exported as Arabic PDFs. Money is stored as integers (no rounding errors), posted entries are locked by database triggers, and on-device integration tests caught and fixed deadlocks in 4 operations.
 
-`Flutter` · `Dart` · `SQLite` · `Material 3` — [Source](https://github.com/AhmedAljbry/Algabri-ERP) · [Android APK](https://github.com/AhmedAljbry/Algabri-ERP/releases/tag/v1.0.0-beta.1)
+`Flutter` · `Dart` · `SQLite` · `Material 3` — [Source](https://github.com/AhmedAljbry/Algabri-ERP) · [⬇ Download Android APK](https://github.com/AhmedAljbry/Algabri-ERP/releases/latest)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AhmedAljbry/Algabri-ERP/main/screenshots/mockups/cinematic-phone.png" width="620" alt="Algabri ERP" />
@@ -64,7 +64,7 @@ Double-entry accounting for several companies in one app, fully offline: 19 modu
 
 Started from the open-source Nexus-POS and rebuilt it as an offline-first suite for 5 business types: grocery, shop, restaurant (tables), pharmacy (prescriptions), and lab (test panels). ZATCA QR invoices on thermal and A4 paper, camera and HID barcode scanning, and PBKDF2 + AES-GCM encrypted backups. Removed N+1 queries and added indexes so reports and search stay fast with 10,000 products and 3,000 invoices.
 
-`Flutter` · `Drift (SQLite)` · `Riverpod` · `GoRouter` · `Kotlin` — [Source](https://github.com/AhmedAljbry/Algabri-POS)
+`Flutter` · `Drift (SQLite)` · `Riverpod` · `GoRouter` · `Kotlin` — [Source](https://github.com/AhmedAljbry/Algabri-POS) · [⬇ Download Android APK](https://github.com/AhmedAljbry/Algabri-POS/releases/latest)
 
 <p align="center">
   <img src="assets/screenshots/algabri_pos/day1_offline.png" width="200" alt="Algabri POS keeps selling offline" />
@@ -94,7 +94,7 @@ Connected Flutter apps for citizens, lawyers, and court staff on one Firebase ba
 
 Built on an MIT-licensed base: a bilingual Arabic/English app with an offline Uthmani Quran reader, recitations, prayer times, Khatmah planner, and daily reminders. Cut the APK from 101.4 MB to 42.3 MB. Available on Uptodown.
 
-`Flutter` · `BLoC / HydratedBloc` · `SQLite`
+`Flutter` · `BLoC / HydratedBloc` · `SQLite` — [Source](https://github.com/AhmedAljbry/Sirate-Mustaqeem) · [⬇ Download Android APK](https://github.com/AhmedAljbry/Sirate-Mustaqeem/releases/latest)
 
 <p align="center">
   <img src="assets/screenshots/sirate/day1_offline.png" width="200" alt="Sirate Mustaqeem works offline" />
